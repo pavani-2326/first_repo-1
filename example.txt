@@ -1,1 +1,2 @@
-this is the assignment for the git life style cycle 
+this is the assignment for the git life style cycle.
+I am writing commands for the purpose of assignment of git life cycle. 
