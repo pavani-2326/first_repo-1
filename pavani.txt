@@ -1,2 +1,3 @@
 this is for 7th assignment 
 the 7th assignment is resolving merge conflicts
+this is also for 8th assignment and it is git push, pull
